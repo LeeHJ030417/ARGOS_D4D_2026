@@ -1,0 +1,20 @@
+# Generated synthetic data — regenerate with `python -m argos.cli generate`.
+# Never commit a full graph dump; submissions should ship minimal/no sample data.
+/data/*.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Tool-specific / local machine config (may contain local absolute paths)
+.claude/
+.codex/
+.agents/
+.codebase-memory/
+
+# OS / editor cruft
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
